@@ -13,9 +13,9 @@
     AI, ML
  - _**Possible Mentors:**_ [Ved Raiyani](https://github.com/vedraiyani)
 
-**Idea 2:** Modify 
+**Idea 2:** Verify answers of fill in the blank type of questions
 
- - _**Description:**_
- - _**Expected Outcomes:**_
- - _**Skills Required:**_
- - _**Possible Mentors:**_ [Shreyas Patel](https://github.com/shreyas29)
+ - _**Description:**_ Till now, we were verifying answers of only OMR sheet based question paper but now we will extends our idea to the fill in the blank type of questions. Here, We will try to extract the answer filled by the student in blanks and we will try to match it with the stored answer of the sentence.(synonymous should be allowed, but we should be able to control it)
+
+ - _**Skills Required:**_ AI, ML, DL, OpenCV, Character Recognition
+ - _**Possible Mentors:**_ [Chintan Raiyani](https://github.com/vedraiyani)
