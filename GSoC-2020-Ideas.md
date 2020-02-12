@@ -1,28 +1,23 @@
-**Idea 1:** Use Artificial Intelligence/Machine Learning for OMR Sheet Detection 
+**Idea 1:** Use Artificial Intelligence/Machine Learning for OMR Sheet Evaluation
 
- - _**Description:**_
+ - _**Description:**_ Currently, our app detect OMR circles using Image Processing only. We want to apply AI/ML for robust OMR Sheet Evaluation.
 
-    Currently, our app detects OMR circles based on Image Processing only. We want to apply AI/ML for enhancing circle detection.
+ - _**Expected Outcomes:**_ OMR Circle detection using AI/ML with/without Image Processing
 
- - _**Expected Outcomes:**_
+ - _**Skills Required:**_ AI, ML, OpenCV (Image processing module)
 
-    OMR Circle detection with AI/ML
+ - _**Possible Mentors:**_ [Shreyas Patel](https://github.com/shreyas29)
 
- - _**Skills Required:**_
+**Idea 2:** Evaluate fill in the blanks questions.
 
-    AI, ML
- - _**Possible Mentors:**_ [Ved Raiyani](https://github.com/vedraiyani)
-
-**Idea 2:** Verify answers of fill in the blank type of questions
-
- - _**Description:**_ Till now, we were verifying answers of only OMR sheet based question paper but now we will extends our idea to the fill in the blank type of questions. Here, We will try to extract the answer filled by the student in blanks and we will try to match it with the stored answer of the sentence.(synonymous should be allowed, but we should be able to control it)
+ - _**Description:**_ Till now, we were verifying answers of only OMR sheet based question paper but now we want to extend our idea to the fill in the blanks questions. Here, We will extract the answer written by the students and we will match it with the stored answer of the sentence.
 
  - _**Skills Required:**_ AI, ML, DL, OpenCV, Character Recognition
  - _**Possible Mentors:**_ [Chintan Raiyani](https://github.com/vedraiyani)
 
-**Idea 3:** Dynamic no of questions detection is allwed for OMR sheet
+**Idea 3:** Dynamic creation and evaluation of OMR Sheet.
 
- - _**Description:**_ Till now, we were defaulting the no of allowed questions in OMR sheet. Using Deep Learning based method we can detect any no of questions but there will be some limitation
+ - _**Description:**_ The user can enter the no. of question. The OMR Sheet will be created accordingly. And you will have to write logic for evaluating OMR Sheet dynamically.
 
  - _**Skills Required:**_ OpenCV
- - _**Possible Mentors:**_ [Shreyas Patel](https://github.com/shreyas29/)
+ - _**Possible Mentors:**_ [Shreyas Patel](https://github.com/shreyas29)
