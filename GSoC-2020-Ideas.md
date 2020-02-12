@@ -19,3 +19,10 @@
 
  - _**Skills Required:**_ AI, ML, DL, OpenCV, Character Recognition
  - _**Possible Mentors:**_ [Chintan Raiyani](https://github.com/vedraiyani)
+
+**Idea 3:** Dynamic no of questions detection is allwed for OMR sheet
+
+ - _**Description:**_ Till now, we were defaulting the no of allowed questions in OMR sheet. Using Deep Learning based method we can detect any no of questions but there will be some limitation
+
+ - _**Skills Required:**_ OpenCV
+ - _**Possible Mentors:**_ [Shreyas Patel](https://github.com/shreyas29/)
